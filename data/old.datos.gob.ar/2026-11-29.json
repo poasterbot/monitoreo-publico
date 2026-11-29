@@ -4,6 +4,7 @@
   "date": "2026-11-29",
   "timezone": "America/Argentina/Buenos_Aires",
   "checks": [
-    {"time": "2026-11-29T00:00:01-03:00", "up": false, "status": 502, "ms": 190, "error": "http 502"}
+    {"time": "2026-11-29T00:00:01-03:00", "up": false, "status": 502, "ms": 190, "error": "http 502"},
+    {"time": "2026-11-29T00:30:01-03:00", "up": false, "status": 504, "ms": 30027, "error": "http 504"}
   ]
 }
