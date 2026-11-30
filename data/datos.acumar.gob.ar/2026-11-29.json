@@ -49,6 +49,7 @@
     {"time": "2026-11-29T21:00:01-03:00", "up": false, "status": null, "ms": 1176, "error": "OSError: [Errno 113] No route to host"},
     {"time": "2026-11-29T21:30:01-03:00", "up": false, "status": null, "ms": 1208, "error": "OSError: [Errno 113] No route to host"},
     {"time": "2026-11-29T22:00:01-03:00", "up": false, "status": null, "ms": 2424, "error": "OSError: [Errno 113] No route to host"},
-    {"time": "2026-11-29T22:30:01-03:00", "up": false, "status": null, "ms": 1912, "error": "OSError: [Errno 113] No route to host"}
+    {"time": "2026-11-29T22:30:01-03:00", "up": false, "status": null, "ms": 1912, "error": "OSError: [Errno 113] No route to host"},
+    {"time": "2026-11-29T23:00:02-03:00", "up": false, "status": null, "ms": 1176, "error": "OSError: [Errno 113] No route to host"}
   ]
 }
