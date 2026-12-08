@@ -20,6 +20,7 @@
     {"time": "2026-12-08T06:30:01-03:00", "up": false, "status": 521, "ms": 19, "error": "http 521"},
     {"time": "2026-12-08T07:00:01-03:00", "up": false, "status": 521, "ms": 18, "error": "http 521"},
     {"time": "2026-12-08T07:30:01-03:00", "up": false, "status": 521, "ms": 17, "error": "http 521"},
-    {"time": "2026-12-08T08:00:01-03:00", "up": false, "status": 521, "ms": 15, "error": "http 521"}
+    {"time": "2026-12-08T08:00:01-03:00", "up": false, "status": 521, "ms": 15, "error": "http 521"},
+    {"time": "2026-12-08T08:30:02-03:00", "up": false, "status": 521, "ms": 17, "error": "http 521"}
   ]
 }
