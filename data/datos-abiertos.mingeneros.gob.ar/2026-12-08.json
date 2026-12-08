@@ -6,6 +6,7 @@
   "checks": [
     {"time": "2026-12-08T00:00:02-03:00", "up": true, "status": 200, "ms": 105, "tls_error": "tls: CERTIFICATE_VERIFY_FAILED"},
     {"time": "2026-12-08T00:30:02-03:00", "up": true, "status": 200, "ms": 212, "tls_error": "tls: CERTIFICATE_VERIFY_FAILED"},
-    {"time": "2026-12-08T01:00:02-03:00", "up": true, "status": 200, "ms": 83, "tls_error": "tls: CERTIFICATE_VERIFY_FAILED"}
+    {"time": "2026-12-08T01:00:02-03:00", "up": true, "status": 200, "ms": 83, "tls_error": "tls: CERTIFICATE_VERIFY_FAILED"},
+    {"time": "2026-12-08T01:30:02-03:00", "up": true, "status": 200, "ms": 78, "tls_error": "tls: CERTIFICATE_VERIFY_FAILED"}
   ]
 }
