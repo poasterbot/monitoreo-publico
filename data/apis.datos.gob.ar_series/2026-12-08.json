@@ -1,0 +1,9 @@
+{
+  "id": "apis.datos.gob.ar_series",
+  "url": "https://apis.datos.gob.ar/series/api/series/?ids=143.3_NO_PR_2004_A_21&limit=1",
+  "date": "2026-12-08",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "checks": [
+    {"time": "2026-12-08T00:00:02-03:00", "up": false, "status": 521, "ms": 170, "error": "http 521"}
+  ]
+}

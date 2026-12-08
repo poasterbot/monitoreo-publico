@@ -1,0 +1,9 @@
+{
+  "id": "apis.datos.gob.ar_georef",
+  "url": "https://apis.datos.gob.ar/georef/api/provincias?max=1",
+  "date": "2026-12-08",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "checks": [
+    {"time": "2026-12-08T00:00:02-03:00", "up": false, "status": 521, "ms": 14, "error": "http 521"}
+  ]
+}
