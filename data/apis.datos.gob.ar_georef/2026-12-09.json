@@ -29,6 +29,7 @@
     {"time": "2026-12-09T11:00:01-03:00", "up": false, "status": 521, "ms": 19, "error": "http 521"},
     {"time": "2026-12-09T11:30:01-03:00", "up": false, "status": 521, "ms": 17, "error": "http 521"},
     {"time": "2026-12-09T12:00:02-03:00", "up": false, "status": 521, "ms": 17, "error": "http 521"},
-    {"time": "2026-12-09T12:30:01-03:00", "up": false, "status": 521, "ms": 18, "error": "http 521"}
+    {"time": "2026-12-09T12:30:01-03:00", "up": false, "status": 521, "ms": 18, "error": "http 521"},
+    {"time": "2026-12-09T13:00:01-03:00", "up": false, "status": 521, "ms": 19, "error": "http 521"}
   ]
 }
