@@ -29,6 +29,7 @@
     {"time": "2026-12-10T11:00:02-03:00", "up": false, "status": 504, "ms": 30028, "error": "http 504"},
     {"time": "2026-12-10T11:30:01-03:00", "up": false, "status": 500, "ms": 39, "error": "http 500"},
     {"time": "2026-12-10T12:00:01-03:00", "up": false, "status": 502, "ms": 372, "error": "http 502"},
-    {"time": "2026-12-10T12:30:01-03:00", "up": false, "status": 502, "ms": 118, "error": "http 502"}
+    {"time": "2026-12-10T12:30:01-03:00", "up": false, "status": 502, "ms": 118, "error": "http 502"},
+    {"time": "2026-12-10T13:00:02-03:00", "up": false, "status": 504, "ms": 30019, "error": "http 504"}
   ]
 }
