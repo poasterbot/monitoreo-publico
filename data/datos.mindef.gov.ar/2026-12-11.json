@@ -38,6 +38,7 @@
     {"time": "2026-12-11T15:30:01-03:00", "up": false, "status": null, "ms": 122, "error": "connection reset", "tls_error": "tls: CERTIFICATE_VERIFY_FAILED"},
     {"time": "2026-12-11T16:00:01-03:00", "up": false, "status": null, "ms": 989, "error": "connection reset", "tls_error": "tls: CERTIFICATE_VERIFY_FAILED"},
     {"time": "2026-12-11T16:30:01-03:00", "up": false, "status": null, "ms": 123, "error": "connection reset", "tls_error": "tls: CERTIFICATE_VERIFY_FAILED"},
-    {"time": "2026-12-11T17:00:01-03:00", "up": false, "status": null, "ms": 122, "error": "connection reset", "tls_error": "tls: CERTIFICATE_VERIFY_FAILED"}
+    {"time": "2026-12-11T17:00:01-03:00", "up": false, "status": null, "ms": 122, "error": "connection reset", "tls_error": "tls: CERTIFICATE_VERIFY_FAILED"},
+    {"time": "2026-12-11T17:30:01-03:00", "up": false, "status": null, "ms": 124, "error": "connection reset", "tls_error": "tls: CERTIFICATE_VERIFY_FAILED"}
   ]
 }
