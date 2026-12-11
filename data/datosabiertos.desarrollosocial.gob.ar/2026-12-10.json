@@ -48,6 +48,7 @@
     {"time": "2026-12-10T21:00:01-03:00", "up": false, "status": null, "ms": 1, "error": "dns"},
     {"time": "2026-12-10T21:30:01-03:00", "up": false, "status": null, "ms": 1, "error": "dns"},
     {"time": "2026-12-10T22:00:01-03:00", "up": false, "status": null, "ms": 1, "error": "dns"},
-    {"time": "2026-12-10T22:30:01-03:00", "up": false, "status": null, "ms": 1, "error": "dns"}
+    {"time": "2026-12-10T22:30:01-03:00", "up": false, "status": null, "ms": 1, "error": "dns"},
+    {"time": "2026-12-10T23:00:01-03:00", "up": false, "status": null, "ms": 1, "error": "dns"}
   ]
 }
