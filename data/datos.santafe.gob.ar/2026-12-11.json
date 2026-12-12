@@ -49,6 +49,7 @@
     {"time": "2026-12-11T21:00:01-03:00", "up": false, "status": null, "ms": 122, "error": "invalid http response"},
     {"time": "2026-12-11T21:30:01-03:00", "up": false, "status": null, "ms": 142, "error": "invalid http response"},
     {"time": "2026-12-11T22:00:01-03:00", "up": false, "status": null, "ms": 105, "error": "invalid http response"},
-    {"time": "2026-12-11T22:30:01-03:00", "up": false, "status": null, "ms": 82, "error": "invalid http response"}
+    {"time": "2026-12-11T22:30:01-03:00", "up": false, "status": null, "ms": 82, "error": "invalid http response"},
+    {"time": "2026-12-11T23:00:01-03:00", "up": false, "status": null, "ms": 101, "error": "invalid http response"}
   ]
 }
