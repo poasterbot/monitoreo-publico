@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1146" height="768" viewBox="0 0 1146 768" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
 <title id="t">Disponibilidad de portales de datos abiertos de Argentina</title>
-<desc id="d">Porcentaje diario de chequeos exitosos por portal, últimos 90 días hasta el 2026-12-12.</desc>
+<desc id="d">Porcentaje diario de chequeos exitosos por portal, últimos 90 días hasta el 2026-12-13.</desc>
 <style>
 .bg{fill:#fcfcfb}.t1{fill:#0b0b0b}.t2{fill:#52514e}.rule{stroke:#e4e3df}
 .full{fill:#0ca30c}.most{fill:#fab219}.some{fill:#ec835a}.none{fill:#d03b3b}.empty{fill:#e4e3df}
@@ -11,7 +11,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 </style>
 <rect class="bg" width="1146" height="768" rx="8"/>
 <text class="t1 h1" x="24" y="36">Disponibilidad de portales de datos abiertos de Argentina</text>
-<text class="t2" x="24" y="56">Porcentaje de chequeos exitosos por día (cada 30 min), últimos 90 días · hasta el 12 dic 2026</text>
+<text class="t2" x="24" y="56">Porcentaje de chequeos exitosos por día (cada 30 min), últimos 90 días · hasta el 13 dic 2026</text>
 <text class="t2" x="1122" y="68" text-anchor="end">90 días</text>
 <text class="t1 h2" x="24" y="91">Nacional</text>
 <line class="rule" x1="24" x2="1122" y1="96.5" y2="96.5"/>
@@ -47,7 +47,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="102.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="102.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="102.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="102.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="588" y="102.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="596" y="102.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="604" y="102.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="612" y="102.0" width="6" height="12" rx="1.5"/>
@@ -59,9 +59,9 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="660" y="102.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="668" y="102.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="676" y="102.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="684" y="102.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="684" y="102.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="692" y="102.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="700" y="102.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="700" y="102.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="708" y="102.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="716" y="102.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="724" y="102.0" width="6" height="12" rx="1.5"/>
@@ -81,8 +81,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="836" y="102.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="844" y="102.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="852" y="102.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="860" y="102.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="868" y="102.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="860" y="102.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="868" y="102.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="876" y="102.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="884" y="102.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="892" y="102.0" width="6" height="12" rx="1.5"/>
@@ -90,8 +90,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="908" y="102.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="916" y="102.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="924" y="102.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="932" y="102.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="940" y="102.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="932" y="102.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="940" y="102.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="948" y="102.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="956" y="102.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="964" y="102.0" width="6" height="12" rx="1.5"/>
@@ -139,11 +139,11 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="118.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="118.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="118.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="118.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="588" y="118.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="596" y="118.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="604" y="118.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="604" y="118.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="612" y="118.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="620" y="118.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="620" y="118.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="628" y="118.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="636" y="118.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="644" y="118.0" width="6" height="12" rx="1.5"/>
@@ -152,7 +152,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="668" y="118.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="676" y="118.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="684" y="118.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="692" y="118.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="692" y="118.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="700" y="118.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="708" y="118.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="716" y="118.0" width="6" height="12" rx="1.5"/>
@@ -166,19 +166,19 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="some" x="780" y="118.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="788" y="118.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="796" y="118.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="804" y="118.0" width="6" height="12" rx="1.5"/>
+<rect class="none" x="804" y="118.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="812" y="118.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="820" y="118.0" width="6" height="12" rx="1.5"/>
-<rect class="none" x="828" y="118.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="836" y="118.0" width="6" height="12" rx="1.5"/>
-<rect class="none" x="844" y="118.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="828" y="118.0" width="6" height="12" rx="1.5"/>
+<rect class="none" x="836" y="118.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="844" y="118.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="852" y="118.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="860" y="118.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="868" y="118.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="876" y="118.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="884" y="118.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="892" y="118.0" width="6" height="12" rx="1.5"/>
-<rect class="none" x="900" y="118.0" width="6" height="12" rx="1.5"/>
+<rect class="none" x="892" y="118.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="900" y="118.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="908" y="118.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="916" y="118.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="924" y="118.0" width="6" height="12" rx="1.5"/>
@@ -198,7 +198,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="some" x="1036" y="118.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="1044" y="118.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="1052" y="118.0" width="6" height="12" rx="1.5"/>
-<text class="t2" x="1122" y="128" text-anchor="end">42,4%</text>
+<text class="t2" x="1122" y="128" text-anchor="end">41,7%</text>
 <text class="t1 mono" x="24" y="144">infra.datos.gob.ar</text>
 <rect class="empty" x="340" y="134.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="348" y="134.0" width="6" height="12" rx="1.5"/>
@@ -231,7 +231,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="134.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="134.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="134.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="134.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="588" y="134.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="596" y="134.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="604" y="134.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="612" y="134.0" width="6" height="12" rx="1.5"/>
@@ -265,8 +265,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="836" y="134.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="844" y="134.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="852" y="134.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="860" y="134.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="868" y="134.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="860" y="134.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="868" y="134.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="876" y="134.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="884" y="134.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="892" y="134.0" width="6" height="12" rx="1.5"/>
@@ -323,7 +323,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="150.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="150.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="150.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="150.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="588" y="150.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="596" y="150.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="604" y="150.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="612" y="150.0" width="6" height="12" rx="1.5"/>
@@ -357,8 +357,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="836" y="150.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="844" y="150.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="852" y="150.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="860" y="150.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="868" y="150.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="860" y="150.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="868" y="150.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="876" y="150.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="884" y="150.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="892" y="150.0" width="6" height="12" rx="1.5"/>
@@ -366,8 +366,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="908" y="150.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="916" y="150.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="924" y="150.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="932" y="150.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="940" y="150.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="932" y="150.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="940" y="150.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="948" y="150.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="956" y="150.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="964" y="150.0" width="6" height="12" rx="1.5"/>
@@ -415,18 +415,18 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="166.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="166.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="588" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="596" y="166.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="604" y="166.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="604" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="612" y="166.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="620" y="166.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="620" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="628" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="636" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="644" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="652" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="660" y="166.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="668" y="166.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="676" y="166.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="668" y="166.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="676" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="684" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="692" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="700" y="166.0" width="6" height="12" rx="1.5"/>
@@ -449,8 +449,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="836" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="844" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="852" y="166.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="860" y="166.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="868" y="166.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="860" y="166.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="868" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="876" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="884" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="892" y="166.0" width="6" height="12" rx="1.5"/>
@@ -458,23 +458,23 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="908" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="916" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="924" y="166.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="932" y="166.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="940" y="166.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="932" y="166.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="940" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="948" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="956" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="964" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="972" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="980" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="988" y="166.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="996" y="166.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="996" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="1004" y="166.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="1012" y="166.0" width="6" height="12" rx="1.5"/>
+<rect class="none" x="1012" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="1020" y="166.0" width="6" height="12" rx="1.5"/>
-<rect class="none" x="1028" y="166.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="1028" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="1036" y="166.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="1044" y="166.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="1044" y="166.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1052" y="166.0" width="6" height="12" rx="1.5"/>
-<text class="t2" x="1122" y="176" text-anchor="end">92,7%</text>
+<text class="t2" x="1122" y="176" text-anchor="end">92,8%</text>
 <text class="t1 mono" x="24" y="192">apis.datos.gob.ar/georef</text>
 <rect class="empty" x="340" y="182.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="348" y="182.0" width="6" height="12" rx="1.5"/>
@@ -507,7 +507,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="182.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="182.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="182.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="182.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="588" y="182.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="596" y="182.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="604" y="182.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="612" y="182.0" width="6" height="12" rx="1.5"/>
@@ -541,32 +541,32 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="836" y="182.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="844" y="182.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="852" y="182.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="860" y="182.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="868" y="182.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="860" y="182.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="868" y="182.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="876" y="182.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="884" y="182.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="892" y="182.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="900" y="182.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="908" y="182.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="900" y="182.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="908" y="182.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="916" y="182.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="924" y="182.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="932" y="182.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="940" y="182.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="948" y="182.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="956" y="182.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="932" y="182.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="940" y="182.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="948" y="182.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="956" y="182.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="964" y="182.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="972" y="182.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="980" y="182.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="988" y="182.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="996" y="182.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="1004" y="182.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="996" y="182.0" width="6" height="12" rx="1.5"/>
+<rect class="none" x="1004" y="182.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="1012" y="182.0" width="6" height="12" rx="1.5"/>
-<rect class="none" x="1020" y="182.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="1020" y="182.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="1028" y="182.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="1036" y="182.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="1036" y="182.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1044" y="182.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1052" y="182.0" width="6" height="12" rx="1.5"/>
-<text class="t2" x="1122" y="192" text-anchor="end">92,9%</text>
+<text class="t2" x="1122" y="192" text-anchor="end">93,0%</text>
 <text class="t1 mono" x="24" y="208">datos.produccion.gob.ar</text>
 <rect class="empty" x="340" y="198.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="348" y="198.0" width="6" height="12" rx="1.5"/>
@@ -599,8 +599,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="198.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="198.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="198.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="198.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="596" y="198.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="588" y="198.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="596" y="198.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="604" y="198.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="612" y="198.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="620" y="198.0" width="6" height="12" rx="1.5"/>
@@ -630,16 +630,16 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="812" y="198.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="820" y="198.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="828" y="198.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="836" y="198.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="844" y="198.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="836" y="198.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="844" y="198.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="852" y="198.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="860" y="198.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="868" y="198.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="860" y="198.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="868" y="198.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="876" y="198.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="884" y="198.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="892" y="198.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="900" y="198.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="908" y="198.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="900" y="198.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="908" y="198.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="916" y="198.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="924" y="198.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="932" y="198.0" width="6" height="12" rx="1.5"/>
@@ -691,8 +691,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="214.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="214.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="214.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="214.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="596" y="214.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="588" y="214.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="596" y="214.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="604" y="214.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="612" y="214.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="620" y="214.0" width="6" height="12" rx="1.5"/>
@@ -719,28 +719,28 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="788" y="214.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="796" y="214.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="804" y="214.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="812" y="214.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="820" y="214.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="812" y="214.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="820" y="214.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="828" y="214.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="836" y="214.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="844" y="214.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="836" y="214.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="844" y="214.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="852" y="214.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="860" y="214.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="868" y="214.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="860" y="214.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="868" y="214.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="876" y="214.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="884" y="214.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="892" y="214.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="900" y="214.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="908" y="214.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="916" y="214.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="924" y="214.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="916" y="214.0" width="6" height="12" rx="1.5"/>
+<rect class="none" x="924" y="214.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="932" y="214.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="940" y="214.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="948" y="214.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="956" y="214.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="964" y="214.0" width="6" height="12" rx="1.5"/>
-<rect class="none" x="972" y="214.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="980" y="214.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="972" y="214.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="980" y="214.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="988" y="214.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="996" y="214.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1004" y="214.0" width="6" height="12" rx="1.5"/>
@@ -750,7 +750,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="1036" y="214.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1044" y="214.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1052" y="214.0" width="6" height="12" rx="1.5"/>
-<text class="t2" x="1122" y="224" text-anchor="end">88,0%</text>
+<text class="t2" x="1122" y="224" text-anchor="end">88,2%</text>
 <text class="t1 mono" x="24" y="240">datos.salud.gob.ar</text>
 <rect class="empty" x="340" y="230.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="348" y="230.0" width="6" height="12" rx="1.5"/>
@@ -783,13 +783,13 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="230.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="230.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="230.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="230.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="596" y="230.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="604" y="230.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="612" y="230.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="620" y="230.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="628" y="230.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="636" y="230.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="588" y="230.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="596" y="230.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="604" y="230.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="612" y="230.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="620" y="230.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="628" y="230.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="636" y="230.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="644" y="230.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="652" y="230.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="660" y="230.0" width="6" height="12" rx="1.5"/>
@@ -817,8 +817,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="836" y="230.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="844" y="230.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="852" y="230.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="860" y="230.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="868" y="230.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="860" y="230.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="868" y="230.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="876" y="230.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="884" y="230.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="892" y="230.0" width="6" height="12" rx="1.5"/>
@@ -826,8 +826,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="908" y="230.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="916" y="230.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="924" y="230.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="932" y="230.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="940" y="230.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="932" y="230.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="940" y="230.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="948" y="230.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="956" y="230.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="964" y="230.0" width="6" height="12" rx="1.5"/>
@@ -875,9 +875,9 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="246.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="246.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="246.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="246.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="588" y="246.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="596" y="246.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="604" y="246.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="604" y="246.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="612" y="246.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="620" y="246.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="628" y="246.0" width="6" height="12" rx="1.5"/>
@@ -909,8 +909,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="836" y="246.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="844" y="246.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="852" y="246.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="860" y="246.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="868" y="246.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="860" y="246.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="868" y="246.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="876" y="246.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="884" y="246.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="892" y="246.0" width="6" height="12" rx="1.5"/>
@@ -967,10 +967,10 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="262.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="262.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="262.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="262.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="588" y="262.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="596" y="262.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="604" y="262.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="612" y="262.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="604" y="262.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="612" y="262.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="620" y="262.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="628" y="262.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="636" y="262.0" width="6" height="12" rx="1.5"/>
@@ -995,14 +995,14 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="788" y="262.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="796" y="262.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="804" y="262.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="812" y="262.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="820" y="262.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="812" y="262.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="820" y="262.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="828" y="262.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="836" y="262.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="844" y="262.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="836" y="262.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="844" y="262.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="852" y="262.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="860" y="262.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="868" y="262.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="860" y="262.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="868" y="262.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="876" y="262.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="884" y="262.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="892" y="262.0" width="6" height="12" rx="1.5"/>
@@ -1059,8 +1059,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="278.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="278.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="278.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="278.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="596" y="278.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="588" y="278.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="596" y="278.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="604" y="278.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="612" y="278.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="620" y="278.0" width="6" height="12" rx="1.5"/>
@@ -1084,23 +1084,23 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="764" y="278.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="772" y="278.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="780" y="278.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="788" y="278.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="796" y="278.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="788" y="278.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="796" y="278.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="804" y="278.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="812" y="278.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="820" y="278.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="828" y="278.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="836" y="278.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="836" y="278.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="844" y="278.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="852" y="278.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="860" y="278.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="868" y="278.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="876" y="278.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="884" y="278.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="876" y="278.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="884" y="278.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="892" y="278.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="900" y="278.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="908" y="278.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="916" y="278.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="916" y="278.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="924" y="278.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="932" y="278.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="940" y="278.0" width="6" height="12" rx="1.5"/>
@@ -1112,12 +1112,12 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="988" y="278.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="996" y="278.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1004" y="278.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="1012" y="278.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="1020" y="278.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="1012" y="278.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="1020" y="278.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1028" y="278.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="1036" y="278.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="1044" y="278.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="1052" y="278.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="1036" y="278.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="1044" y="278.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="1052" y="278.0" width="6" height="12" rx="1.5"/>
 <text class="t2" x="1122" y="288" text-anchor="end">99,4%</text>
 <text class="t1 mono" x="24" y="304">datos.cultura.gob.ar</text>
 <rect class="empty" x="340" y="294.0" width="6" height="12" rx="1.5"/>
@@ -1151,7 +1151,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="294.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="294.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="294.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="294.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="588" y="294.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="596" y="294.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="604" y="294.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="612" y="294.0" width="6" height="12" rx="1.5"/>
@@ -1185,8 +1185,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="836" y="294.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="844" y="294.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="852" y="294.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="860" y="294.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="868" y="294.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="860" y="294.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="868" y="294.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="876" y="294.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="884" y="294.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="892" y="294.0" width="6" height="12" rx="1.5"/>
@@ -1243,7 +1243,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="310.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="310.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="310.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="310.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="588" y="310.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="596" y="310.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="604" y="310.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="612" y="310.0" width="6" height="12" rx="1.5"/>
@@ -1254,8 +1254,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="652" y="310.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="660" y="310.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="668" y="310.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="676" y="310.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="684" y="310.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="676" y="310.0" width="6" height="12" rx="1.5"/>
+<rect class="none" x="684" y="310.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="692" y="310.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="700" y="310.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="708" y="310.0" width="6" height="12" rx="1.5"/>
@@ -1302,7 +1302,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="none" x="1036" y="310.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="1044" y="310.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="1052" y="310.0" width="6" height="12" rx="1.5"/>
-<text class="t2" x="1122" y="320" text-anchor="end">19,4%</text>
+<text class="t2" x="1122" y="320" text-anchor="end">19,1%</text>
 <text class="t1 mono" x="24" y="336">datos.mininterior.gob.ar</text>
 <rect class="empty" x="340" y="326.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="348" y="326.0" width="6" height="12" rx="1.5"/>
@@ -1335,7 +1335,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="326.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="326.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="326.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="326.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="588" y="326.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="596" y="326.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="604" y="326.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="612" y="326.0" width="6" height="12" rx="1.5"/>
@@ -1357,8 +1357,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="740" y="326.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="748" y="326.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="756" y="326.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="764" y="326.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="772" y="326.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="764" y="326.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="772" y="326.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="780" y="326.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="788" y="326.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="796" y="326.0" width="6" height="12" rx="1.5"/>
@@ -1366,11 +1366,11 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="812" y="326.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="820" y="326.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="828" y="326.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="836" y="326.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="844" y="326.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="836" y="326.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="844" y="326.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="852" y="326.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="860" y="326.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="868" y="326.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="860" y="326.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="868" y="326.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="876" y="326.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="884" y="326.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="892" y="326.0" width="6" height="12" rx="1.5"/>
@@ -1427,7 +1427,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="342.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="342.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="342.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="342.0" width="6" height="12" rx="1.5"/>
+<rect class="none" x="588" y="342.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="596" y="342.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="604" y="342.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="612" y="342.0" width="6" height="12" rx="1.5"/>
@@ -1519,7 +1519,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="358.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="358.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="358.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="358.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="588" y="358.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="596" y="358.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="604" y="358.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="612" y="358.0" width="6" height="12" rx="1.5"/>
@@ -1532,8 +1532,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="668" y="358.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="676" y="358.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="684" y="358.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="692" y="358.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="700" y="358.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="692" y="358.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="700" y="358.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="708" y="358.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="716" y="358.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="724" y="358.0" width="6" height="12" rx="1.5"/>
@@ -1541,8 +1541,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="740" y="358.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="748" y="358.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="756" y="358.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="764" y="358.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="772" y="358.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="764" y="358.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="772" y="358.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="780" y="358.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="788" y="358.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="796" y="358.0" width="6" height="12" rx="1.5"/>
@@ -1553,8 +1553,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="836" y="358.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="844" y="358.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="852" y="358.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="860" y="358.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="868" y="358.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="860" y="358.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="868" y="358.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="876" y="358.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="884" y="358.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="892" y="358.0" width="6" height="12" rx="1.5"/>
@@ -1611,9 +1611,9 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="374.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="374.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="374.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="374.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="596" y="374.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="604" y="374.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="588" y="374.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="596" y="374.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="604" y="374.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="612" y="374.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="620" y="374.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="628" y="374.0" width="6" height="12" rx="1.5"/>
@@ -1645,32 +1645,32 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="836" y="374.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="844" y="374.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="852" y="374.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="860" y="374.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="868" y="374.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="860" y="374.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="868" y="374.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="876" y="374.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="884" y="374.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="892" y="374.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="900" y="374.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="908" y="374.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="916" y="374.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="924" y="374.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="932" y="374.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="924" y="374.0" width="6" height="12" rx="1.5"/>
+<rect class="none" x="932" y="374.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="940" y="374.0" width="6" height="12" rx="1.5"/>
-<rect class="none" x="948" y="374.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="956" y="374.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="948" y="374.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="956" y="374.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="964" y="374.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="972" y="374.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="980" y="374.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="988" y="374.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="996" y="374.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="1004" y="374.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="1012" y="374.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="996" y="374.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="1004" y="374.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="1012" y="374.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1020" y="374.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1028" y="374.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1036" y="374.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1044" y="374.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1052" y="374.0" width="6" height="12" rx="1.5"/>
-<text class="t2" x="1122" y="384" text-anchor="end">94,8%</text>
+<text class="t2" x="1122" y="384" text-anchor="end">94,9%</text>
 <text class="t1 mono" x="24" y="400">datos.arsat.com.ar</text>
 <rect class="empty" x="340" y="390.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="348" y="390.0" width="6" height="12" rx="1.5"/>
@@ -1703,7 +1703,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="390.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="390.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="390.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="390.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="588" y="390.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="596" y="390.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="604" y="390.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="612" y="390.0" width="6" height="12" rx="1.5"/>
@@ -1737,8 +1737,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="836" y="390.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="844" y="390.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="852" y="390.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="860" y="390.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="868" y="390.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="860" y="390.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="868" y="390.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="876" y="390.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="884" y="390.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="892" y="390.0" width="6" height="12" rx="1.5"/>
@@ -1795,9 +1795,9 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="406.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="406.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="406.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="406.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="596" y="406.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="604" y="406.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="588" y="406.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="596" y="406.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="604" y="406.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="612" y="406.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="620" y="406.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="628" y="406.0" width="6" height="12" rx="1.5"/>
@@ -1823,14 +1823,14 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="788" y="406.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="796" y="406.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="804" y="406.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="812" y="406.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="820" y="406.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="812" y="406.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="820" y="406.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="828" y="406.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="836" y="406.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="844" y="406.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="836" y="406.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="844" y="406.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="852" y="406.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="860" y="406.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="868" y="406.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="860" y="406.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="868" y="406.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="876" y="406.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="884" y="406.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="892" y="406.0" width="6" height="12" rx="1.5"/>
@@ -1841,8 +1841,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="932" y="406.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="940" y="406.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="948" y="406.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="956" y="406.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="964" y="406.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="956" y="406.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="964" y="406.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="972" y="406.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="980" y="406.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="988" y="406.0" width="6" height="12" rx="1.5"/>
@@ -1887,7 +1887,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="422.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="422.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="422.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="422.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="588" y="422.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="596" y="422.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="604" y="422.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="612" y="422.0" width="6" height="12" rx="1.5"/>
@@ -1899,8 +1899,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="660" y="422.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="668" y="422.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="676" y="422.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="684" y="422.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="692" y="422.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="684" y="422.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="692" y="422.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="700" y="422.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="708" y="422.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="716" y="422.0" width="6" height="12" rx="1.5"/>
@@ -1921,14 +1921,14 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="836" y="422.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="844" y="422.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="852" y="422.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="860" y="422.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="868" y="422.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="860" y="422.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="868" y="422.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="876" y="422.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="884" y="422.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="892" y="422.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="900" y="422.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="908" y="422.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="916" y="422.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="908" y="422.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="916" y="422.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="924" y="422.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="932" y="422.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="940" y="422.0" width="6" height="12" rx="1.5"/>
@@ -1979,7 +1979,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="438.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="438.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="438.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="438.0" width="6" height="12" rx="1.5"/>
+<rect class="none" x="588" y="438.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="596" y="438.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="604" y="438.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="612" y="438.0" width="6" height="12" rx="1.5"/>
@@ -2071,7 +2071,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="454.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="454.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="454.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="454.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="588" y="454.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="596" y="454.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="604" y="454.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="612" y="454.0" width="6" height="12" rx="1.5"/>
@@ -2088,8 +2088,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="700" y="454.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="708" y="454.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="716" y="454.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="724" y="454.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="732" y="454.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="724" y="454.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="732" y="454.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="740" y="454.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="748" y="454.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="756" y="454.0" width="6" height="12" rx="1.5"/>
@@ -2105,8 +2105,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="836" y="454.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="844" y="454.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="852" y="454.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="860" y="454.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="868" y="454.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="860" y="454.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="868" y="454.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="876" y="454.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="884" y="454.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="892" y="454.0" width="6" height="12" rx="1.5"/>
@@ -2163,11 +2163,11 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="470.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="470.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="470.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="470.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="588" y="470.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="596" y="470.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="604" y="470.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="612" y="470.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="620" y="470.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="612" y="470.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="620" y="470.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="628" y="470.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="636" y="470.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="644" y="470.0" width="6" height="12" rx="1.5"/>
@@ -2197,8 +2197,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="836" y="470.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="844" y="470.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="852" y="470.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="860" y="470.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="868" y="470.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="860" y="470.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="868" y="470.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="876" y="470.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="884" y="470.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="892" y="470.0" width="6" height="12" rx="1.5"/>
@@ -2255,7 +2255,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="486.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="486.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="486.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="486.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="588" y="486.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="596" y="486.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="604" y="486.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="612" y="486.0" width="6" height="12" rx="1.5"/>
@@ -2288,9 +2288,9 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="828" y="486.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="836" y="486.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="844" y="486.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="852" y="486.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="852" y="486.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="860" y="486.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="868" y="486.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="868" y="486.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="876" y="486.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="884" y="486.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="892" y="486.0" width="6" height="12" rx="1.5"/>
@@ -2347,7 +2347,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="502.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="502.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="588" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="596" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="604" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="612" y="502.0" width="6" height="12" rx="1.5"/>
@@ -2355,25 +2355,25 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="628" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="636" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="644" y="502.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="652" y="502.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="660" y="502.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="652" y="502.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="660" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="668" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="676" y="502.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="684" y="502.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="692" y="502.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="700" y="502.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="708" y="502.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="716" y="502.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="724" y="502.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="732" y="502.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="684" y="502.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="692" y="502.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="700" y="502.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="708" y="502.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="716" y="502.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="724" y="502.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="732" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="740" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="748" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="756" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="764" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="772" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="780" y="502.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="788" y="502.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="796" y="502.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="788" y="502.0" width="6" height="12" rx="1.5"/>
+<rect class="none" x="796" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="804" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="812" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="820" y="502.0" width="6" height="12" rx="1.5"/>
@@ -2390,14 +2390,14 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="none" x="908" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="916" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="924" y="502.0" width="6" height="12" rx="1.5"/>
-<rect class="none" x="932" y="502.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="940" y="502.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="932" y="502.0" width="6" height="12" rx="1.5"/>
+<rect class="none" x="940" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="948" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="956" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="964" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="972" y="502.0" width="6" height="12" rx="1.5"/>
-<rect class="none" x="980" y="502.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="988" y="502.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="980" y="502.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="988" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="996" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1004" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1012" y="502.0" width="6" height="12" rx="1.5"/>
@@ -2406,7 +2406,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="1036" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1044" y="502.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1052" y="502.0" width="6" height="12" rx="1.5"/>
-<text class="t2" x="1122" y="512" text-anchor="end">58,8%</text>
+<text class="t2" x="1122" y="512" text-anchor="end">59,5%</text>
 <text class="t1 mono" x="24" y="528">datos.csjn.gov.ar</text>
 <rect class="empty" x="340" y="518.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="348" y="518.0" width="6" height="12" rx="1.5"/>
@@ -2439,22 +2439,22 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="518.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="518.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="518.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="518.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="596" y="518.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="588" y="518.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="596" y="518.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="604" y="518.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="612" y="518.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="620" y="518.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="620" y="518.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="628" y="518.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="636" y="518.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="644" y="518.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="652" y="518.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="660" y="518.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="668" y="518.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="676" y="518.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="660" y="518.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="668" y="518.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="676" y="518.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="684" y="518.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="692" y="518.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="692" y="518.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="700" y="518.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="708" y="518.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="708" y="518.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="716" y="518.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="724" y="518.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="732" y="518.0" width="6" height="12" rx="1.5"/>
@@ -2469,20 +2469,20 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="804" y="518.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="812" y="518.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="820" y="518.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="828" y="518.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="836" y="518.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="828" y="518.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="836" y="518.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="844" y="518.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="852" y="518.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="860" y="518.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="860" y="518.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="868" y="518.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="876" y="518.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="876" y="518.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="884" y="518.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="892" y="518.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="900" y="518.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="908" y="518.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="916" y="518.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="924" y="518.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="932" y="518.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="908" y="518.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="916" y="518.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="924" y="518.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="932" y="518.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="940" y="518.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="948" y="518.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="956" y="518.0" width="6" height="12" rx="1.5"/>
@@ -2497,7 +2497,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="1028" y="518.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1036" y="518.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1044" y="518.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="1052" y="518.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="1052" y="518.0" width="6" height="12" rx="1.5"/>
 <text class="t2" x="1122" y="528" text-anchor="end">99,3%</text>
 <text class="t1 h2" x="24" y="549">Provincias y municipios</text>
 <line class="rule" x1="24" x2="1122" y1="554.5" y2="554.5"/>
@@ -2533,66 +2533,66 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="596" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="604" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="588" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="596" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="604" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="612" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="620" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="628" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="636" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="620" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="628" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="636" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="644" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="652" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="660" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="668" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="668" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="676" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="684" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="692" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="700" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="708" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="716" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="684" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="692" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="700" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="708" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="716" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="724" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="732" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="740" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="748" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="740" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="748" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="756" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="764" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="764" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="772" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="780" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="788" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="796" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="804" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="812" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="804" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="812" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="820" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="828" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="836" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="844" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="852" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="860" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="860" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="868" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="876" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="876" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="884" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="892" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="900" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="892" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="900" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="908" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="916" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="924" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="932" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="916" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="924" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="932" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="940" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="948" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="956" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="964" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="972" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="980" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="988" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="996" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="948" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="956" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="964" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="972" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="980" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="988" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="996" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="1004" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="1012" y="560.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="1020" y="560.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="1020" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="1028" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="1036" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="1044" y="560.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="1052" y="560.0" width="6" height="12" rx="1.5"/>
-<text class="t2" x="1122" y="570" text-anchor="end">90,7%</text>
+<text class="t2" x="1122" y="570" text-anchor="end">90,8%</text>
 <text class="t1 mono" x="24" y="586">datos.legislatura.gob.ar</text>
 <rect class="empty" x="340" y="576.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="348" y="576.0" width="6" height="12" rx="1.5"/>
@@ -2625,7 +2625,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="576.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="576.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="576.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="576.0" width="6" height="12" rx="1.5"/>
+<rect class="none" x="588" y="576.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="596" y="576.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="604" y="576.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="612" y="576.0" width="6" height="12" rx="1.5"/>
@@ -2717,7 +2717,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="592.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="592.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="592.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="592.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="588" y="592.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="596" y="592.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="604" y="592.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="612" y="592.0" width="6" height="12" rx="1.5"/>
@@ -2731,8 +2731,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="676" y="592.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="684" y="592.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="692" y="592.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="700" y="592.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="708" y="592.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="700" y="592.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="708" y="592.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="716" y="592.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="724" y="592.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="732" y="592.0" width="6" height="12" rx="1.5"/>
@@ -2742,17 +2742,17 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="764" y="592.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="772" y="592.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="780" y="592.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="788" y="592.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="796" y="592.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="804" y="592.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="812" y="592.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="788" y="592.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="796" y="592.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="804" y="592.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="812" y="592.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="820" y="592.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="828" y="592.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="836" y="592.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="844" y="592.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="852" y="592.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="860" y="592.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="868" y="592.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="860" y="592.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="868" y="592.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="876" y="592.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="884" y="592.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="892" y="592.0" width="6" height="12" rx="1.5"/>
@@ -2809,17 +2809,17 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="608.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="608.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="596" y="608.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="588" y="608.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="596" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="604" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="612" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="620" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="628" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="636" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="644" y="608.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="652" y="608.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="660" y="608.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="668" y="608.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="652" y="608.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="660" y="608.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="668" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="676" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="684" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="692" y="608.0" width="6" height="12" rx="1.5"/>
@@ -2828,8 +2828,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="716" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="724" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="732" y="608.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="740" y="608.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="748" y="608.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="740" y="608.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="748" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="756" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="764" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="772" y="608.0" width="6" height="12" rx="1.5"/>
@@ -2843,14 +2843,14 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="836" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="844" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="852" y="608.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="860" y="608.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="868" y="608.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="860" y="608.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="868" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="876" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="884" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="892" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="900" y="608.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="908" y="608.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="916" y="608.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="908" y="608.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="916" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="924" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="932" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="940" y="608.0" width="6" height="12" rx="1.5"/>
@@ -2863,9 +2863,9 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="996" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1004" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1012" y="608.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="1020" y="608.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="1020" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="1028" y="608.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="1036" y="608.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="1036" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1044" y="608.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1052" y="608.0" width="6" height="12" rx="1.5"/>
 <text class="t2" x="1122" y="618" text-anchor="end">98,2%</text>
@@ -2901,7 +2901,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="624.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="624.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="624.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="624.0" width="6" height="12" rx="1.5"/>
+<rect class="none" x="588" y="624.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="596" y="624.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="604" y="624.0" width="6" height="12" rx="1.5"/>
 <rect class="none" x="612" y="624.0" width="6" height="12" rx="1.5"/>
@@ -2993,7 +2993,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="640.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="640.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="640.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="640.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="588" y="640.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="596" y="640.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="604" y="640.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="612" y="640.0" width="6" height="12" rx="1.5"/>
@@ -3001,23 +3001,23 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="628" y="640.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="636" y="640.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="644" y="640.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="652" y="640.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="660" y="640.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="652" y="640.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="660" y="640.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="668" y="640.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="676" y="640.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="684" y="640.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="692" y="640.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="700" y="640.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="708" y="640.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="716" y="640.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="724" y="640.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="716" y="640.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="724" y="640.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="732" y="640.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="740" y="640.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="748" y="640.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="756" y="640.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="764" y="640.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="748" y="640.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="756" y="640.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="764" y="640.0" width="6" height="12" rx="1.5"/>
 <rect class="some" x="772" y="640.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="780" y="640.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="780" y="640.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="788" y="640.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="796" y="640.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="804" y="640.0" width="6" height="12" rx="1.5"/>
@@ -3027,8 +3027,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="836" y="640.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="844" y="640.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="852" y="640.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="860" y="640.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="868" y="640.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="860" y="640.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="868" y="640.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="876" y="640.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="884" y="640.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="892" y="640.0" width="6" height="12" rx="1.5"/>
@@ -3052,7 +3052,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="1036" y="640.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1044" y="640.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1052" y="640.0" width="6" height="12" rx="1.5"/>
-<text class="t2" x="1122" y="650" text-anchor="end">97,8%</text>
+<text class="t2" x="1122" y="650" text-anchor="end">97,9%</text>
 <text class="t1 mono" x="24" y="666">ckan.ciudaddemendoza.gov.ar</text>
 <rect class="empty" x="340" y="656.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="348" y="656.0" width="6" height="12" rx="1.5"/>
@@ -3085,13 +3085,13 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="656.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="656.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="656.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="656.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="588" y="656.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="596" y="656.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="604" y="656.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="604" y="656.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="612" y="656.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="620" y="656.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="628" y="656.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="636" y="656.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="628" y="656.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="636" y="656.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="644" y="656.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="652" y="656.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="660" y="656.0" width="6" height="12" rx="1.5"/>
@@ -3119,32 +3119,32 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="836" y="656.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="844" y="656.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="852" y="656.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="860" y="656.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="868" y="656.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="876" y="656.0" width="6" height="12" rx="1.5"/>
-<rect class="some" x="884" y="656.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="860" y="656.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="868" y="656.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="876" y="656.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="884" y="656.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="892" y="656.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="900" y="656.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="908" y="656.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="908" y="656.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="916" y="656.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="924" y="656.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="924" y="656.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="932" y="656.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="940" y="656.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="948" y="656.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="956" y="656.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="964" y="656.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="964" y="656.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="972" y="656.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="980" y="656.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="988" y="656.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="996" y="656.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="996" y="656.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1004" y="656.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1012" y="656.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="1020" y="656.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="1028" y="656.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="1036" y="656.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="1044" y="656.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="1052" y="656.0" width="6" height="12" rx="1.5"/>
-<text class="t2" x="1122" y="666" text-anchor="end">99,1%</text>
+<rect class="most" x="1020" y="656.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="1028" y="656.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="1036" y="656.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="1044" y="656.0" width="6" height="12" rx="1.5"/>
+<rect class="some" x="1052" y="656.0" width="6" height="12" rx="1.5"/>
+<text class="t2" x="1122" y="666" text-anchor="end">98,9%</text>
 <text class="t1 mono" x="24" y="682">datosabiertos.mercedes.gob.ar</text>
 <rect class="empty" x="340" y="672.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="348" y="672.0" width="6" height="12" rx="1.5"/>
@@ -3177,7 +3177,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="672.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="672.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="672.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="672.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="588" y="672.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="596" y="672.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="604" y="672.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="612" y="672.0" width="6" height="12" rx="1.5"/>
@@ -3192,8 +3192,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="684" y="672.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="692" y="672.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="700" y="672.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="708" y="672.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="716" y="672.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="708" y="672.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="716" y="672.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="724" y="672.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="732" y="672.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="740" y="672.0" width="6" height="12" rx="1.5"/>
@@ -3208,11 +3208,11 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="812" y="672.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="820" y="672.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="828" y="672.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="836" y="672.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="844" y="672.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="836" y="672.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="844" y="672.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="852" y="672.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="860" y="672.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="868" y="672.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="860" y="672.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="868" y="672.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="876" y="672.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="884" y="672.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="892" y="672.0" width="6" height="12" rx="1.5"/>
@@ -3229,11 +3229,11 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="980" y="672.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="988" y="672.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="996" y="672.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="1004" y="672.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="1012" y="672.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="1020" y="672.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="1004" y="672.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="1012" y="672.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="1020" y="672.0" width="6" height="12" rx="1.5"/>
 <rect class="most" x="1028" y="672.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="1036" y="672.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="1036" y="672.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1044" y="672.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="1052" y="672.0" width="6" height="12" rx="1.5"/>
 <text class="t2" x="1122" y="682" text-anchor="end">99,6%</text>
@@ -3269,7 +3269,7 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="empty" x="564" y="688.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="572" y="688.0" width="6" height="12" rx="1.5"/>
 <rect class="empty" x="580" y="688.0" width="6" height="12" rx="1.5"/>
-<rect class="empty" x="588" y="688.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="588" y="688.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="596" y="688.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="604" y="688.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="612" y="688.0" width="6" height="12" rx="1.5"/>
@@ -3303,8 +3303,8 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="836" y="688.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="844" y="688.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="852" y="688.0" width="6" height="12" rx="1.5"/>
-<rect class="full" x="860" y="688.0" width="6" height="12" rx="1.5"/>
-<rect class="most" x="868" y="688.0" width="6" height="12" rx="1.5"/>
+<rect class="most" x="860" y="688.0" width="6" height="12" rx="1.5"/>
+<rect class="full" x="868" y="688.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="876" y="688.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="884" y="688.0" width="6" height="12" rx="1.5"/>
 <rect class="full" x="892" y="688.0" width="6" height="12" rx="1.5"/>
@@ -3330,14 +3330,14 @@ text{font-size:12px}.h1{font-size:16px;font-weight:600}.h2{font-size:12px;font-w
 <rect class="full" x="1052" y="688.0" width="6" height="12" rx="1.5"/>
 <text class="t2" x="1122" y="698" text-anchor="end">99,9%</text>
 <line class="rule" x1="340.5" x2="340.5" y1="704" y2="710"/>
-<text class="t2" x="340" y="724">14 sep</text>
-<line class="rule" x1="476.5" x2="476.5" y1="704" y2="710"/>
-<text class="t2" x="476" y="724">oct</text>
-<line class="rule" x1="724.5" x2="724.5" y1="704" y2="710"/>
-<text class="t2" x="724" y="724">nov</text>
-<line class="rule" x1="964.5" x2="964.5" y1="704" y2="710"/>
-<text class="t2" x="964" y="724">dic</text>
-<text class="t2" x="1058" y="724" text-anchor="end">12 dic</text>
+<text class="t2" x="340" y="724">15 sep</text>
+<line class="rule" x1="468.5" x2="468.5" y1="704" y2="710"/>
+<text class="t2" x="468" y="724">oct</text>
+<line class="rule" x1="716.5" x2="716.5" y1="704" y2="710"/>
+<text class="t2" x="716" y="724">nov</text>
+<line class="rule" x1="956.5" x2="956.5" y1="704" y2="710"/>
+<text class="t2" x="956" y="724">dic</text>
+<text class="t2" x="1058" y="724" text-anchor="end">13 dic</text>
 <rect class="full" x="340" y="734" width="10" height="10" rx="2"/>
 <text class="t2" x="355" y="744">100%</text>
 <rect class="most" x="401" y="734" width="10" height="10" rx="2"/>
