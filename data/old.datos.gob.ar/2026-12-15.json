@@ -41,6 +41,7 @@
     {"time": "2026-12-15T17:00:01-03:00", "up": false, "status": 500, "ms": 35, "error": "http 500"},
     {"time": "2026-12-15T17:30:01-03:00", "up": true, "status": 200, "ms": 21658},
     {"time": "2026-12-15T18:00:02-03:00", "up": false, "status": 502, "ms": 38, "error": "http 502"},
-    {"time": "2026-12-15T18:30:01-03:00", "up": false, "status": 500, "ms": 114, "error": "http 500"}
+    {"time": "2026-12-15T18:30:01-03:00", "up": false, "status": 500, "ms": 114, "error": "http 500"},
+    {"time": "2026-12-15T19:00:01-03:00", "up": false, "status": 500, "ms": 18, "error": "http 500"}
   ]
 }
