@@ -50,6 +50,7 @@
     {"time": "2026-12-14T21:30:01-03:00", "up": false, "status": null, "ms": 30014, "error": "timeout"},
     {"time": "2026-12-14T22:00:01-03:00", "up": false, "status": 502, "ms": 69, "error": "http 502"},
     {"time": "2026-12-14T22:30:01-03:00", "up": false, "status": 500, "ms": 28, "error": "http 500"},
-    {"time": "2026-12-14T23:00:01-03:00", "up": false, "status": 500, "ms": 34, "error": "http 500"}
+    {"time": "2026-12-14T23:00:01-03:00", "up": false, "status": 500, "ms": 34, "error": "http 500"},
+    {"time": "2026-12-14T23:30:01-03:00", "up": false, "status": null, "ms": 30032, "error": "timeout"}
   ]
 }
