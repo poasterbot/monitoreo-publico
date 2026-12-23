@@ -12,6 +12,7 @@
     {"time": "2026-12-23T02:30:01-03:00", "up": false, "status": null, "ms": 1, "error": "dns"},
     {"time": "2026-12-23T03:00:02-03:00", "up": false, "status": null, "ms": 1, "error": "dns"},
     {"time": "2026-12-23T03:30:01-03:00", "up": false, "status": null, "ms": 0, "error": "dns"},
-    {"time": "2026-12-23T04:00:01-03:00", "up": false, "status": null, "ms": 1, "error": "dns"}
+    {"time": "2026-12-23T04:00:01-03:00", "up": false, "status": null, "ms": 1, "error": "dns"},
+    {"time": "2026-12-23T04:30:01-03:00", "up": false, "status": null, "ms": 1, "error": "dns"}
   ]
 }
