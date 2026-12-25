@@ -4,6 +4,7 @@
   "date": "2026-12-25",
   "timezone": "America/Argentina/Buenos_Aires",
   "checks": [
-    {"time": "2026-12-25T00:00:01-03:00", "up": false, "status": null, "ms": 110, "error": "invalid http response"}
+    {"time": "2026-12-25T00:00:01-03:00", "up": false, "status": null, "ms": 110, "error": "invalid http response"},
+    {"time": "2026-12-25T00:30:01-03:00", "up": false, "status": null, "ms": 79, "error": "invalid http response"}
   ]
 }
