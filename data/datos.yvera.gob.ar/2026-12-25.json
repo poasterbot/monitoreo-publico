@@ -40,6 +40,7 @@
     {"time": "2026-12-25T16:30:02-03:00", "up": false, "status": 403, "ms": 38, "error": "http 403"},
     {"time": "2026-12-25T17:00:01-03:00", "up": false, "status": 403, "ms": 29, "error": "http 403"},
     {"time": "2026-12-25T17:30:01-03:00", "up": false, "status": 403, "ms": 30, "error": "http 403"},
-    {"time": "2026-12-25T18:00:01-03:00", "up": false, "status": 403, "ms": 21, "error": "http 403"}
+    {"time": "2026-12-25T18:00:01-03:00", "up": false, "status": 403, "ms": 21, "error": "http 403"},
+    {"time": "2026-12-25T18:30:01-03:00", "up": false, "status": 403, "ms": 29, "error": "http 403"}
   ]
 }
