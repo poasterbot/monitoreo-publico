@@ -5,6 +5,7 @@
   "timezone": "America/Argentina/Buenos_Aires",
   "checks": [
     {"time": "2026-12-27T06:30:02-03:00", "up": false, "status": null, "ms": 30015, "error": "timeout"},
-    {"time": "2026-12-27T07:00:01-03:00", "up": false, "status": null, "ms": 30035, "error": "timeout"}
+    {"time": "2026-12-27T07:00:01-03:00", "up": false, "status": null, "ms": 30035, "error": "timeout"},
+    {"time": "2026-12-27T07:30:02-03:00", "up": false, "status": null, "ms": 30025, "error": "timeout"}
   ]
 }
