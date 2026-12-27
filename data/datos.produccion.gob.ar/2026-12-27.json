@@ -15,6 +15,7 @@
     {"time": "2026-12-27T10:30:01-03:00", "up": false, "status": null, "ms": 30015, "error": "timeout"},
     {"time": "2026-12-27T11:00:01-03:00", "up": false, "status": null, "ms": 30017, "error": "timeout"},
     {"time": "2026-12-27T11:30:01-03:00", "up": false, "status": null, "ms": 30015, "error": "timeout"},
-    {"time": "2026-12-27T12:00:02-03:00", "up": false, "status": null, "ms": 30010, "error": "timeout"}
+    {"time": "2026-12-27T12:00:02-03:00", "up": false, "status": null, "ms": 30010, "error": "timeout"},
+    {"time": "2026-12-27T12:30:01-03:00", "up": false, "status": null, "ms": 30038, "error": "timeout"}
   ]
 }
