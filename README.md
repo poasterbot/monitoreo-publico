@@ -12,28 +12,28 @@ este gráfico con los últimos 90 días.
 ## Estado
 
 <!-- uptime:start -->
-_Actualizado el 2026-12-25._
+_Actualizado el 2026-12-26._
 
 | Portal | Último chequeo | 7 días | 90 días |
 |---|---|--:|--:|
 | [datos.gob.ar](https://datos.gob.ar/) | 🟢 disponible | 100% | 99,7% |
-| [old.datos.gob.ar](https://old.datos.gob.ar/) | 🟢 disponible | 55,4% | 42,0% |
+| [old.datos.gob.ar](https://old.datos.gob.ar/) | 🟢 disponible | 66,5% | 42,8% |
 | [infra.datos.gob.ar](https://infra.datos.gob.ar/catalog/sspm/data.json) | 🟢 disponible | 100% | 99,9% |
 | [monitoreo.datos.gob.ar](https://monitoreo.datos.gob.ar/catalog/jgm/data.json) | 🟢 disponible | 100% | 99,9% |
 | [apis.datos.gob.ar/series](https://apis.datos.gob.ar/series/api/series/?ids=143.3_NO_PR_2004_A_21&limit=1) | 🟢 disponible | 98,5% | 93,8% |
-| [apis.datos.gob.ar/georef](https://apis.datos.gob.ar/georef/api/provincias?max=1) | 🟢 disponible | 100% | 94,2% |
-| [datos.produccion.gob.ar](https://datos.produccion.gob.ar/) | 🔴 timeout | 71,1% | 96,6% |
-| [datos.energia.gob.ar](http://datos.energia.gob.ar/) | 🟢 disponible | 100% | 90,2% |
+| [apis.datos.gob.ar/georef](https://apis.datos.gob.ar/georef/api/provincias?max=1) | 🟢 disponible | 100% | 94,3% |
+| [datos.produccion.gob.ar](https://datos.produccion.gob.ar/) | 🔴 timeout | 57,6% | 95,4% |
+| [datos.energia.gob.ar](http://datos.energia.gob.ar/) | 🟢 disponible | 100% | 90,4% |
 | [datos.salud.gob.ar](https://datos.salud.gob.ar/) | 🟢 disponible | 100% | 99,7% |
 | [datos.transporte.gob.ar](https://datos.transporte.gob.ar/) | 🟢 disponible | 100% | 99,7% |
 | [datos.magyp.gob.ar](https://datos.magyp.gob.ar/) | 🟢 disponible | 100% | 99,5% |
 | [datos.jus.gob.ar](https://datos.jus.gob.ar/) | 🟢 disponible | 100% | 99,2% |
 | [datos.cultura.gob.ar](https://datos.cultura.gob.ar/) | 🟢 disponible | 100% | 99,9% |
-| [datos.yvera.gob.ar](https://datos.yvera.gob.ar/) | 🔴 http 403 | 0% | 15,8% |
+| [datos.yvera.gob.ar](https://datos.yvera.gob.ar/) | 🔴 http 403 | 0% | 15,6% |
 | [datos.mininterior.gob.ar](https://datos.mininterior.gob.ar/) | 🟢 disponible | 100% | 99,9% |
 | [datos.mindef.gov.ar](https://datos.mindef.gov.ar/) | 🔴 connection reset | 0% | 0% |
 | [datos.pami.org.ar](https://datos.pami.org.ar/) | 🟢 disponible | 100% | 99,5% |
-| [datos.acumar.gob.ar](https://datos.acumar.gob.ar/) | 🟢 disponible | 99,4% | 95,5% |
+| [datos.acumar.gob.ar](https://datos.acumar.gob.ar/) | 🟢 disponible | 99,4% | 95,6% |
 | [datos.arsat.com.ar](https://datos.arsat.com.ar/) | 🟢 disponible | 100% | 99,9% |
 | [datasets.datos.mincyt.gob.ar](https://datasets.datos.mincyt.gob.ar/) | 🟢 disponible | 100% | 99,5% |
 | [datosabiertos.ssn.gob.ar](https://datosabiertos.ssn.gob.ar/) | 🟢 disponible | 100% | 99,9% |
@@ -41,9 +41,9 @@ _Actualizado el 2026-12-25._
 | [datos-abiertos.mingeneros.gob.ar](https://datos-abiertos.mingeneros.gob.ar/) | 🟢 disponible | 100% | 99,5% |
 | [transparencia.enargas.gob.ar](https://transparencia.enargas.gob.ar/) | 🟢 disponible | 100% | 99,9% |
 | [www.presupuestoabierto.gob.ar](https://www.presupuestoabierto.gob.ar/) | 🟢 disponible | 100% | 99,9% |
-| [datos.hcdn.gob.ar](https://datos.hcdn.gob.ar/) | 🟢 disponible | 100% | 66,4% |
-| [datos.csjn.gov.ar](https://datos.csjn.gov.ar/) | 🟢 disponible | 98,8% | 99,3% |
-| [data.buenosaires.gob.ar](https://data.buenosaires.gob.ar/) | 🟢 disponible | 99,7% | 92,0% |
+| [datos.hcdn.gob.ar](https://datos.hcdn.gob.ar/) | 🟢 disponible | 100% | 66,9% |
+| [datos.csjn.gov.ar](https://datos.csjn.gov.ar/) | 🟢 disponible | 98,5% | 99,2% |
+| [data.buenosaires.gob.ar](https://data.buenosaires.gob.ar/) | 🟢 disponible | 100% | 92,1% |
 | [datos.legislatura.gob.ar](https://datos.legislatura.gob.ar/) | 🔴 connection refused | 0% | 0% |
 | [datos.tsjbaires.gov.ar](https://datos.tsjbaires.gov.ar/) | 🟢 disponible | 100% | 99,8% |
 | [portal.hcdiputados-ba.gov.ar](https://portal.hcdiputados-ba.gov.ar/) | 🟢 disponible | 100% | 98,5% |
