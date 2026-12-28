@@ -20,6 +20,7 @@
     {"time": "2026-12-28T06:30:01-03:00", "up": false, "status": null, "ms": 1, "error": "dns"},
     {"time": "2026-12-28T07:00:02-03:00", "up": false, "status": null, "ms": 1, "error": "dns"},
     {"time": "2026-12-28T07:30:02-03:00", "up": false, "status": null, "ms": 1, "error": "dns"},
-    {"time": "2026-12-28T08:00:02-03:00", "up": false, "status": null, "ms": 1, "error": "dns"}
+    {"time": "2026-12-28T08:00:02-03:00", "up": false, "status": null, "ms": 1, "error": "dns"},
+    {"time": "2026-12-28T08:30:01-03:00", "up": false, "status": null, "ms": 1, "error": "dns"}
   ]
 }
