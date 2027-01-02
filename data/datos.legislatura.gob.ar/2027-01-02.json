@@ -20,6 +20,7 @@
     {"time": "2027-01-02T07:00:01-03:00", "up": false, "status": null, "ms": 3, "error": "connection refused"},
     {"time": "2027-01-02T07:30:01-03:00", "up": false, "status": null, "ms": 3, "error": "connection refused"},
     {"time": "2027-01-02T08:00:01-03:00", "up": false, "status": null, "ms": 3, "error": "connection refused"},
-    {"time": "2027-01-02T08:30:01-03:00", "up": false, "status": null, "ms": 3, "error": "connection refused"}
+    {"time": "2027-01-02T08:30:01-03:00", "up": false, "status": null, "ms": 3, "error": "connection refused"},
+    {"time": "2027-01-02T09:00:01-03:00", "up": false, "status": null, "ms": 4, "error": "connection refused"}
   ]
 }
